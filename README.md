@@ -50,9 +50,9 @@ Other scripts:
 
 | Script | What it does |
 | --- | --- |
-| `npm run build` | Production build |
+| `npm run build` | Production build. It currently fails on Next 16: `next.config.ts` has a custom `webpack` function and Next 16 builds with Turbopack by default. Use `next build --webpack` or add a `turbopack` config. |
 | `npm run start` | Serve the production build |
-| `npm run lint` | `next lint` |
+| `npm run lint` | Runs `next lint`, which Next 16 removed, so this script fails until it's changed to call ESLint directly |
 
 ## Environment variables
 
