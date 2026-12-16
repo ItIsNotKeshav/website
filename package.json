@@ -51,7 +51,7 @@
     "input-otp": "^1.4.2",
     "lucide-react": "^0.462.0",
     "motion": "^12.29.2",
-    "next": "16.2.2",
+    "next": "16.5.2",
     "next-themes": "^0.4.0",
     "nodemailer": "^8.0.4",
     "ogl": "^1.0.11",
@@ -75,13 +75,14 @@
     "@types/react-dom": "19.2.3",
     "autoprefixer": "^10.4.21",
     "eslint": "^9.39.4",
-    "eslint-config-next": "16.2.2",
+    "eslint-config-next": "16.5.2",
     "postcss": "^8.5.6",
     "tailwindcss": "^3.4.17",
     "typescript": "^5.8.3"
   },
   "overrides": {
     "@types/react": "19.2.14",
-    "@types/react-dom": "19.2.3"
+    "@types/react-dom": "19.2.3",
+    "postcss-selector-parser": "^6.1.6"
   }
 }
